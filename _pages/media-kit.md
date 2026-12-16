@@ -2,28 +2,32 @@
 layout: page
 permalink: /media-kit/
 title: "Hamza Kyamanywa: media kit"
+description: "Press bios, background facts, coverage, and story pages with photos and video."
 nav: false
 ---
 
-## Award story
+## Stories and events
 
-**Ugandan engineer in Korea named Business Leader of the Year at KAFXA 2026**
-
-SUWON, South Korea. Ugandan engineer and startup founder Hamza Kyamanywa was named Business Leader of the Year at the third Korea-Africa Excellence Awards (KAFXA), held at Ajou University in Suwon on 17 October 2026.
-
-The winner slide shown on stage credited him with “demonstrating exceptional entrepreneurial leadership, fostering innovation, and creating opportunities that advance African excellence”.
-
-Kyamanywa was one of four nominees in the category. He walked to the stage with a Ugandan flag and held it up in front of the audience. In his speech he congratulated the other nominees and spoke about a letter service he built for prisoners in Korea.
-
-He came to Korea from Uganda in 2018 on the Global Korea Scholarship and studied electrical engineering at Korea University. He went on to found HoverNotes, an AI tool that turns online videos into study notes.
-
-“HoverNotes grew from my struggle to learn from recorded lectures during COVID-19,” he wrote in his nomination statement, published on the KAFXA website. He said the product shows that “an African technologist in Korea can create globally useful educational software without a large team or outside capital”.
-
-HoverNotes launched in beta in November 2024. Its Chrome Web Store listing showed about 30,000 users in December 2026.
-
-Kyamanywa is also co-founder and CTO of Quest, which is building an agentic operating system for tour operators in East Africa that includes trip planning, pricing and quotes, and president of the Ugandans in South Korea Association (USKA). He created JonjaBird, a letter service that connects foreign inmates in Korea with their families abroad. His home page says it handled more than 100 letters in its first year.
-
-KAFXA’s 2026 awards drew 17 nominations in four categories, the Korean news site NextPost reported. Public voting counted for 40 percent of the result and a jury for 60 percent.
+<div class="media-kit-stories">
+{%- for story in site.data.media_kit.stories %}
+  <div class="media-kit-story-card">
+    {%- if story.image %}
+    <div class="media-kit-story-thumb">
+      <a href="{{ story.url | relative_url }}">
+        <img src="{{ story.image | relative_url }}" alt="{{ story.image_alt }}" loading="lazy">
+      </a>
+    </div>
+    {%- endif %}
+    <div class="media-kit-story-body">
+      <h3><a href="{{ story.url | relative_url }}">{{ story.title }}</a></h3>
+      <p class="media-kit-story-meta">{{ story.date }} &middot; {{ story.location }}</p>
+      <p class="media-kit-story-summary">{{ story.summary }}</p>
+      <p class="media-kit-story-contents">{{ story.contents_label }}.</p>
+      <p class="mb-0"><a class="media-kit-story-link" href="{{ story.url | relative_url }}">Open story and media &rarr;</a></p>
+    </div>
+  </div>
+{%- endfor %}
+</div>
 
 ## Short bio
 
@@ -43,13 +47,12 @@ In October 2026 he was named Business Leader of the Year at the third Korea-Afri
 
 ## Fact sheet
 
+For KAFXA 2026 event details, nominees and award-title wording, see [Business Leader of the Year at KAFXA 2026]({{ '/media-kit/kafxa-2026/' | relative_url }}).
+
+<div class="media-kit-table-wrap" markdown="1">
+
 | Fact | Detail | Source |
 | --- | --- | --- |
-| Award | Business Leader of the Year. His certificate gives the longer title “Business Leader, Entrepreneur & Start Up of the Year” | Winner slide, trophy, NextPost; certificate |
-| Event | Korea-Africa Excellence Awards (KAFXA) 2026, third edition | KAFXA website, NextPost |
-| Date | Saturday 17 October 2026 | Certificates, NextPost |
-| Place | Woncheon Hall, Room 251, Ajou University, Suwon | Event listing on Waegook; NextPost confirms the university |
-| Other nominees in the category | Casmir Agossou (Benin), Judith Shabalala (South Africa), Meme Mbe (Cameroon) | Stage slides, NextPost |
 | Nationality and base | Ugandan, based in Seoul | KAFXA profile, untilhamza.com |
 | Education | Electrical engineering, Korea University, cum laude. Global Korea Scholarship, 2018 | untilhamza.com |
 | HoverNotes | Founder. Browser extension that writes notes from what is said and shown in a video. Beta launched November 2024. About 30,000 Chrome Web Store users | Yonhap; HoverNotes press page; store listing read 16 December 2026 |
@@ -57,16 +60,7 @@ In October 2026 he was named Business Leader of the Year at the third Korea-Afri
 | JonjaBird | Creator. Paid letter service for foreign inmates in Korea and their families. More than 100 letters in its first year | untilhamza.com (letter count); jonjabird.com (service) |
 | USKA | President since 2026, previously vice-president | ugkorea.org |
 
-## Note to editors: the award’s name
-
-This kit uses “Business Leader of the Year”, the wording on the winner slide and the trophy. His certificate, the presenter and KAFXA’s website used longer forms. Each source’s wording:
-
-- **Winner slide:** “Business Leader of the Year Award”.
-- **Trophy:** “Winner, Business Leader of the year”.
-- **Winner’s certificate:** “Winner, Business Leader, Entrepreneur & Start Up of the Year”.
-- **KAFXA website, category name:** “Business leader, entrepreneur or startup of the year”.
-- **Presenter, reading aloud on stage:** “Business Leader, Entrepreneur and Startup of the Year Award”.
-- **NextPost:** “Business Leader of the Year”.
+</div>
 
 ## Story angles
 
@@ -84,8 +78,6 @@ This kit uses “Business Leader of the Year”, the wording on the winner slide
 {: .text-break}
 
 ## Links and contact
-
-**About KAFXA:** KAFXA recognises Africans making an impact in Korea. Its website describes a process of open nominations, review and community voting. [https://kafxa.org](https://kafxa.org)
 
 **Websites:** [untilhamza.com](https://untilhamza.com), [hovernotes.io](https://hovernotes.io), [questbooking.ai](https://questbooking.ai), [jonjabird.com](https://jonjabird.com), [ugkorea.org](https://ugkorea.org)
 

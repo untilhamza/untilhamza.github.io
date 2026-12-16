@@ -133,8 +133,8 @@ Click any photo to enlarge, or use the direct file link below each caption.
 <div class="media-kit-videos">
 
   <figure class="media-kit-video-card">
-    <div class="media-kit-video-frame">
-      <video controls preload="metadata" playsinline aria-label="Acceptance speech excerpt: Hamza Kyamanywa speaking at KAFXA 2026 about building HoverNotes during COVID-19 in Korea and why impactful projects are not always the highest-earning ones">
+    <div class="media-kit-video-frame media-kit-video-frame-landscape">
+      <video controls preload="metadata" playsinline width="1280" height="720" poster="{{ '/assets/img/media-kit/kafxa-2026/06-kafxa-acceptance-speech-podium.jpg' | relative_url }}" aria-label="Acceptance speech excerpt: Hamza Kyamanywa speaking at KAFXA 2026 about building HoverNotes during COVID-19 in Korea and why impactful projects are not always the highest-earning ones">
         <source src="{{ '/assets/video/media-kit/kafxa-2026/01-kafxa-speech-impact-highlight.mp4' | relative_url }}" type="video/mp4">
         Your browser does not support HTML5 video. <a href="{{ '/assets/video/media-kit/kafxa-2026/01-kafxa-speech-impact-highlight.mp4' | relative_url }}" download>Download the MP4 clip</a>.
       </video>
@@ -147,7 +147,7 @@ Click any photo to enlarge, or use the direct file link below each caption.
 
   <figure class="media-kit-video-card">
     <div class="media-kit-video-frame media-kit-video-frame-vertical">
-      <video controls preload="metadata" playsinline aria-label="Red-carpet clip: Hamza Kyamanywa posing with his KAFXA 2026 trophy and certificates in front of the KAFXA backdrop, with a close-up of the trophy engraving">
+      <video controls preload="metadata" playsinline width="480" height="854" poster="{{ '/assets/img/media-kit/kafxa-2026/01-kafxa-red-carpet-portrait-awards.jpg' | relative_url }}" aria-label="Red-carpet clip: Hamza Kyamanywa posing with his KAFXA 2026 trophy and certificates in front of the KAFXA backdrop, with a close-up of the trophy engraving">
         <source src="{{ '/assets/video/media-kit/kafxa-2026/03-kafxa-red-carpet-broll.mp4' | relative_url }}" type="video/mp4">
         Your browser does not support HTML5 video. <a href="{{ '/assets/video/media-kit/kafxa-2026/03-kafxa-red-carpet-broll.mp4' | relative_url }}" download>Download the MP4 clip</a>.
       </video>
@@ -162,7 +162,7 @@ Click any photo to enlarge, or use the direct file link below each caption.
 
 ## Event fact sheet
 
-<div class="media-kit-table-wrap" markdown="1">
+<div class="media-kit-table-wrap media-kit-table-card" markdown="1">
 
 | Fact | Detail | Source |
 | --- | --- | --- |

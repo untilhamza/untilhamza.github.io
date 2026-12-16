@@ -14,7 +14,7 @@ nav: false
     {%- if story.image %}
     <div class="media-kit-story-thumb">
       <a href="{{ story.url | relative_url }}">
-        <img src="{{ story.image | relative_url }}" alt="{{ story.image_alt }}" loading="lazy">
+        <img src="{{ story.image | relative_url }}" alt="{{ story.image_alt }}" width="{{ story.image_width }}" height="{{ story.image_height }}">
       </a>
     </div>
     {%- endif %}
@@ -49,7 +49,7 @@ In October 2026 he was named Business Leader of the Year at the third Korea-Afri
 
 For KAFXA 2026 event details, nominees and award-title wording, see [Business Leader of the Year at KAFXA 2026]({{ '/media-kit/kafxa-2026/' | relative_url }}).
 
-<div class="media-kit-table-wrap" markdown="1">
+<div class="media-kit-table-wrap media-kit-table-card" markdown="1">
 
 | Fact | Detail | Source |
 | --- | --- | --- |

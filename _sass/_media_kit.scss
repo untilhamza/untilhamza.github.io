@@ -26,6 +26,7 @@
 .media-kit-story-card {
   display: flex;
   flex-direction: column;
+  min-width: 0;
   gap: 1rem;
   padding: 1rem;
   background-color: var(--global-card-bg-color);
@@ -42,17 +43,29 @@
 
 .media-kit-story-thumb {
   flex: 0 0 auto;
+  min-width: 0;
   width: 100%;
-  max-width: 220px;
+  max-width: 240px;
+  margin: 0 auto;
 
   @media (min-width: 576px) {
     width: 165px;
+    margin: 0;
   }
 
+  a {
+    display: block;
+  }
+
+  /* Set explicit aspect ratio directly on the image so iOS WebKit never
+     collapses or oversizes the card inside a flex column. */
   img {
     display: block;
     width: 100%;
     height: auto;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    object-position: top;
     max-width: 100%;
     border-radius: 4px;
     border: 1px solid var(--global-divider-color);
@@ -93,7 +106,7 @@
 
 .media-kit-gallery {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: minmax(0, 1fr);
   gap: 1.25rem;
   margin: 1rem 0 2rem;
 
@@ -105,6 +118,7 @@
 
 .media-kit-item {
   margin: 0;
+  min-width: 0;
   max-width: 100%;
   background-color: var(--global-card-bg-color);
   border: 1px solid var(--global-divider-color);
@@ -112,7 +126,8 @@
   overflow: hidden;
 
   .media-kit-photo-frame {
-    background-color: var(--global-code-bg-color);
+    min-width: 0;
+    background-color: rgba(0, 0, 0, 0.03);
     border-bottom: 1px solid var(--global-divider-color);
     text-align: center;
 
@@ -121,9 +136,13 @@
       width: 100%;
       max-width: 100%;
       height: auto;
-      max-height: 440px;
+      max-height: 540px;
       object-fit: contain;
       margin: 0 auto;
+
+      @media (min-width: 640px) {
+        max-height: 460px;
+      }
     }
   }
 
@@ -158,6 +177,10 @@
   }
 }
 
+html[data-theme='dark'] .media-kit-item .media-kit-photo-frame {
+  background-color: rgba(255, 255, 255, 0.04);
+}
+
 .media-kit-item-wide {
   @media (min-width: 640px) {
     grid-column: 1 / -1;
@@ -166,13 +189,14 @@
 
 .media-kit-videos {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: minmax(0, 1fr);
   gap: 1.25rem;
   margin: 1rem 0 2rem;
 }
 
 .media-kit-video-card {
   margin: 0;
+  min-width: 0;
   max-width: 100%;
   background-color: var(--global-card-bg-color);
   border: 1px solid var(--global-divider-color);
@@ -180,6 +204,7 @@
   overflow: hidden;
 
   .media-kit-video-frame {
+    min-width: 0;
     background-color: #111;
     border-bottom: 1px solid var(--global-divider-color);
     display: flex;
@@ -192,11 +217,19 @@
       max-width: 100%;
       height: auto;
       max-height: 520px;
+      background-color: #111;
     }
   }
 
+  .media-kit-video-frame-landscape video {
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+  }
+
   .media-kit-video-frame-vertical video {
-    max-width: 340px;
+    max-width: 320px;
+    aspect-ratio: 480 / 854;
+    object-fit: cover;
   }
 
   figcaption {
@@ -234,5 +267,67 @@
   table {
     width: 100%;
     margin-bottom: 0;
+    border-collapse: collapse;
+
+    th,
+    td {
+      padding: 0.6rem 0.75rem;
+      vertical-align: top;
+      border-top: 1px solid var(--global-divider-color);
+      text-align: left;
+    }
+
+    thead th {
+      border-top: 0;
+      border-bottom: 2px solid var(--global-divider-color);
+    }
+  }
+
+  @media (max-width: 575.98px) {
+    overflow-x: visible;
+
+    table,
+    tbody,
+    tr,
+    td {
+      display: block;
+      width: 100%;
+    }
+
+    thead {
+      display: none !important;
+    }
+
+    tr {
+      padding: 0.65rem 0;
+      border-bottom: 1px solid var(--global-divider-color);
+
+      &:first-child {
+        border-top: 1px solid var(--global-divider-color);
+      }
+    }
+
+    td {
+      padding: 0.1rem 0;
+      border: 0 !important;
+      font-size: 0.95rem;
+      line-height: 1.45;
+
+      &:first-child {
+        font-weight: 600;
+        margin-bottom: 0.15rem;
+      }
+
+      &:last-child {
+        font-size: 0.82rem;
+        color: var(--global-text-color-light);
+        margin-top: 0.25rem;
+
+        &::before {
+          content: "Source: ";
+          font-weight: 500;
+        }
+      }
+    }
   }
 }

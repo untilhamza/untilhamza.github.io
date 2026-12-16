@@ -7,6 +7,8 @@ stories:
     location: "Ajou University, Suwon, South Korea"
     url: "/media-kit/kafxa-2026/"
     image: "/assets/img/media-kit/kafxa-2026/01-kafxa-red-carpet-portrait-awards.jpg"
+    image_width: 1200
+    image_height: 1600
     image_alt: "Hamza Kyamanywa on the red carpet at the Korea-Africa Excellence Awards in Suwon, South Korea, holding his Business Leader of the Year trophy and two framed certificates."
     summary: "Ugandan engineer and startup founder Hamza Kyamanywa was named Business Leader of the Year at the third Korea-Africa Excellence Awards (KAFXA)."
     contents_label: "Award story, event fact sheet, award-name note, 9 photos and 2 short video clips"

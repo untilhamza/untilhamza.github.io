@@ -140,8 +140,47 @@ Click any photo to enlarge, or use the direct file link below each caption.
       </video>
     </div>
     <figcaption>
-      <p><strong>Acceptance speech excerpt (0:30):</strong> Hamza Kyamanywa speaks about building HoverNotes from his experience studying online during COVID-19 in Korea and why the most impactful projects are not always the ones that make the most money, at KAFXA 2026 in Suwon on 17 October 2026.</p>
+      <p><strong>Acceptance speech — HoverNotes and impact (0:30):</strong> Hamza Kyamanywa speaks about building HoverNotes from his experience studying online during COVID-19 in Korea and why the most impactful projects are not always the ones that make the most money, at KAFXA 2026 in Suwon on 17 October 2026.</p>
       <p class="media-kit-file-meta"><span>1280 &times; 720 MP4 (H.264/AAC) &middot; 0:30 &middot; 6.6 MB</span> <a href="{{ '/assets/video/media-kit/kafxa-2026/01-kafxa-speech-impact-highlight.mp4' | relative_url }}" download>Download MP4</a></p>
+    </figcaption>
+  </figure>
+
+  <figure class="media-kit-video-card">
+    <div class="media-kit-video-frame media-kit-video-frame-landscape">
+      <video controls preload="metadata" playsinline width="854" height="480" poster="{{ '/assets/img/media-kit/kafxa-2026/poster-kafxa-speech-community-thanks.jpg' | relative_url }}" aria-label="Acceptance speech excerpt: Hamza Kyamanywa thanking his family in Uganda, friends, fellow Ugandans in South Korea, and the wider African community at KAFXA 2026">
+        <source src="{{ '/assets/video/media-kit/kafxa-2026/kafxa-speech-community-thanks.mp4' | relative_url }}" type="video/mp4">
+        Your browser does not support HTML5 video. <a href="{{ '/assets/video/media-kit/kafxa-2026/kafxa-speech-community-thanks.mp4' | relative_url }}" download>Download the MP4 clip</a>.
+      </video>
+    </div>
+    <figcaption>
+      <p><strong>Acceptance speech — family and African community (0:39):</strong> Hamza Kyamanywa thanks his mother and family in Uganda, friends in the audience, fellow Ugandans in South Korea, and the wider African diaspora community for their support and encouragement, at KAFXA 2026 in Suwon on 17 October 2026.</p>
+      <p class="media-kit-file-meta"><span>854 &times; 480 MP4 (H.264/AAC) &middot; 0:39 &middot; 6.5 MB</span> <a href="{{ '/assets/video/media-kit/kafxa-2026/kafxa-speech-community-thanks.mp4' | relative_url }}" download>Download MP4</a></p>
+    </figcaption>
+  </figure>
+
+  <figure class="media-kit-video-card">
+    <div class="media-kit-video-frame media-kit-video-frame-landscape">
+      <video controls preload="metadata" playsinline width="854" height="480" poster="{{ '/assets/img/media-kit/kafxa-2026/poster-kafxa-speech-business-decision.jpg' | relative_url }}" aria-label="Acceptance speech excerpt: Hamza Kyamanywa describing his decision to use his savings to start a business rather than look for another job at KAFXA 2026">
+        <source src="{{ '/assets/video/media-kit/kafxa-2026/kafxa-speech-business-decision.mp4' | relative_url }}" type="video/mp4">
+        Your browser does not support HTML5 video. <a href="{{ '/assets/video/media-kit/kafxa-2026/kafxa-speech-business-decision.mp4' | relative_url }}" download>Download the MP4 clip</a>.
+      </video>
+    </div>
+    <figcaption>
+      <p><strong>Acceptance speech — deciding to start a business (0:18):</strong> Hamza Kyamanywa describes choosing between finding another job and using his savings to try building a business for four months, saying the award feels like a signal they are moving in the right direction, at KAFXA 2026 in Suwon on 17 October 2026.</p>
+      <p class="media-kit-file-meta"><span>854 &times; 480 MP4 (H.264/AAC) &middot; 0:18 &middot; 2.9 MB</span> <a href="{{ '/assets/video/media-kit/kafxa-2026/kafxa-speech-business-decision.mp4' | relative_url }}" download>Download MP4</a></p>
+    </figcaption>
+  </figure>
+
+  <figure class="media-kit-video-card">
+    <div class="media-kit-video-frame media-kit-video-frame-landscape">
+      <video controls preload="metadata" playsinline width="854" height="480" poster="{{ '/assets/img/media-kit/kafxa-2026/poster-kafxa-speech-prison-letters.jpg' | relative_url }}" aria-label="Acceptance speech excerpt: Hamza Kyamanywa describing the automated letter service connecting foreign prisoners in Korea with their families abroad and closing his remarks at KAFXA 2026">
+        <source src="{{ '/assets/video/media-kit/kafxa-2026/kafxa-speech-prison-letters.mp4' | relative_url }}" type="video/mp4">
+        Your browser does not support HTML5 video. <a href="{{ '/assets/video/media-kit/kafxa-2026/kafxa-speech-prison-letters.mp4' | relative_url }}" download>Download the MP4 clip</a>.
+      </video>
+    </div>
+    <figcaption>
+      <p><strong>Acceptance speech — prison letter service and closing remarks (0:25):</strong> Hamza Kyamanywa explains how his automated system scans letters from prisoners in Korea for their families abroad and prints digital replies to post back to the prisons, noting its impact before closing his speech, at KAFXA 2026 in Suwon on 17 October 2026.</p>
+      <p class="media-kit-file-meta"><span>854 &times; 480 MP4 (H.264/AAC) &middot; 0:25 &middot; 3.9 MB</span> <a href="{{ '/assets/video/media-kit/kafxa-2026/kafxa-speech-prison-letters.mp4' | relative_url }}" download>Download MP4</a></p>
     </figcaption>
   </figure>
 

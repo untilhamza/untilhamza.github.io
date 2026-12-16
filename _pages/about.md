@@ -51,6 +51,7 @@ I work mainly with TypeScript, React/Next.js, Python, FastAPI, LangGraph/LangCha
 Always happy to connect with fellow builders, talk through difficult engineering problems, and exchange ideas about AI, learning, and building useful products.
 
 - [Resume]({{ '/cv/' | relative_url }}) · [Download PDF]({{ '/assets/pdf/2026-10-13-Hamza-Kyamanywa-Resume.pdf' | relative_url }})
+- [Media kit]({{ '/media-kit/' | relative_url }})
 - [LinkedIn](https://www.linkedin.com/in/untilhamza)
 - [GitHub](https://github.com/untilhamza)
 - [Email](mailto:untilhamza@gmail.com)

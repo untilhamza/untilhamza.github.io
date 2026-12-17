@@ -17,7 +17,7 @@ from reportlab.lib.styles import ParagraphStyle
 from reportlab.platypus import KeepTogether, Paragraph, SimpleDocTemplate, Spacer
 
 ROOT = Path(__file__).resolve().parents[1]
-STAMP = "2026-10-13"
+STAMP = "2026-12-17"
 PDF = ROOT / "assets/pdf" / f"{STAMP}-Hamza-Kyamanywa-Resume.pdf"
 MARKDOWN = ROOT / f"{STAMP}-hamza-kyamanywa-resume.md"
 DATA = json.loads(subprocess.check_output([
@@ -58,13 +58,13 @@ story = [
               fontName="Helvetica-Bold", fontSize=25, leading=29, spaceAfter=5)),
     Paragraph("Technical Founder | Full-Stack AI Engineer", role_style),
     Paragraph('Seoul, South Korea | <link href="mailto:untilhamza@gmail.com">untilhamza@gmail.com</link>', meta_style),
-    Paragraph('<link href="https://untilhamza.github.io">untilhamza.github.io</link> | '
+    Paragraph('<link href="https://untilhamza.com">untilhamza.com</link> | '
               '<link href="https://www.linkedin.com/in/untilhamza">LinkedIn</link> | '
               '<link href="https://github.com/untilhamza">GitHub</link>', meta_style),
     Spacer(1, 5),
 ]
 markdown = [f"# Hamza Kyamanywa\n\nTechnical Founder | Full-Stack AI Engineer\n\n"
-            f"Seoul, South Korea | untilhamza@gmail.com | https://untilhamza.github.io\n\n"
+            f"Seoul, South Korea | untilhamza@gmail.com | https://untilhamza.com\n\n"
             f"Updated {STAMP}. Generated from `_data/cv.yml` by `bin/build_resume.py`.\n"]
 
 # Keep the PDF focused on current work first; skills remain near the top of
@@ -102,7 +102,7 @@ def footer(canvas, doc):
     canvas.saveState()
     canvas.setFont("Helvetica", 8)
     canvas.setFillColor(colors.HexColor("#66747b"))
-    canvas.drawString(42, 25, "Hamza Kyamanywa | October 2026")
+    canvas.drawString(42, 25, "Hamza Kyamanywa | December 2026")
     canvas.drawRightString(A4[0] - 42, 25, str(doc.page))
     canvas.restoreState()
 
@@ -117,7 +117,7 @@ MARKDOWN.write_text("".join(markdown), encoding="utf-8")
 resume = {
     "basics": {
         "name": "Hamza Kyamanywa", "label": "Technical Founder | Full-Stack AI Engineer",
-        "email": "untilhamza@gmail.com", "url": "https://untilhamza.github.io",
+        "email": "untilhamza@gmail.com", "url": "https://untilhamza.com",
         "location": {"city": "Seoul", "countryCode": "KR"},
         "summary": plain(SECTIONS["Professional Summary"]["contents"][0]),
         "profiles": [{"network": "LinkedIn", "username": "untilhamza", "url": "https://www.linkedin.com/in/untilhamza"},

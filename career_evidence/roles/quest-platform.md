@@ -2,20 +2,20 @@
 
 ## Metadata
 
-- Evidence status: Verified local repo and user-stated CTO/co-founder role, 3-person team leadership, Kampala/Uganda setup, and remote-from-Seoul work location; exact dates need confirmation
-- Public name: Quest Travel Planning Platform
+- Evidence status: Verified local repos (`quest-web-app` v0.113.0, `hoversite`, `quest-pdf-service` v1.20.9) and user-stated CTO/co-founder role, 3-person team leadership, Kampala/Uganda setup, and remote-from-Seoul work location
+- Public name: Quest
 - Organization/client: Quest, Kampala, Uganda
-- Public URL: https://questheaven.com
+- Public URL: https://questbooking.ai (formerly https://questheaven.com, which redirects)
 - Role/title: CTO and Co-founder
 - Period: Dec 2025 - Present (verified against live LinkedIn profile on 2026-10-13)
 - Location: Remote, Kampala (Uganda)
-- Source repo: `private-local-workspace/quest/quest-web-app`
+- Source repos: `private-local-workspace/quest/quest-web-app`, `private-local-workspace/quest/hoversite`, `private-local-workspace/quest/quest-pdf-service`
 - Repo remote: `https://github.com/questdev-canine/quest-web-app.git`
-- Existing public artifacts: Not yet integrated into site/resume
+- Existing public artifacts: `_pages/about.md`, `_data/cv.yml`, `_projects/00_quest.md`, generated resume outputs
 
 ## One-Line Positioning
 
-Co-founded and leads technology for Quest (https://questheaven.com), a Kampala, Uganda-based travel planning platform for tour and travel companies. Quest helps operators prepare trips from shared and company-specific destination data, plan itineraries, price trips accurately, and turn those plans into quotes, documents, emails, and marketing materials while Hamza works remotely from Seoul.
+Co-founded and leads technology for Quest (https://questbooking.ai), an agentic operating system for tour and safari operators in East Africa. Quest unifies an East Africa safari pricing engine, an in-app AI agent (Questy / Ask Quest), managed safari website hosting and chat-based AI site editing, automated SEO blogging, tour packages, CRM/bookings, and branded trip PDFs while Hamza leads the 3-person team remotely from Seoul.
 
 ## Context
 
@@ -129,22 +129,33 @@ User clarification on 2026-06-06: describe Quest as travel planning software, no
 - Local repo: `private-local-workspace/quest/quest-web-app`
 - Repo README describes product, stack, user roles, admin panel, operator dashboard, and deployment workflow.
 
-## Direction update - November 4, 2026 (Strong draft; wording not yet approved)
+## Platform Evolution & December 2026 Verified Evidence (v0.113.0)
 
-Source: `quest-web-app/docs/progress/quest-content-platform-plan.md` (started 2026-10-28) and `docs/reference/agent-architecture-history.md` (2026-10-31), plus Hamza's statement on 2026-11-04 that Quest "is more of an agentic system... an OS for tour operators" (he is still deciding how to describe it).
+Sources verified read-only in local Quest repos on 2026-12-17: `quest-web-app` (v0.113.0, 2,900+ commits), `docs/reference/what-we-are.md`, `docs/reference/agent-architecture-history.md`, `docs/reference/questy-context.md`, `docs/reference/managed-websites.md`, `docs/progress/questy-model-benchmarks.md`, `docs/progress/pricing-v2-plan.md` (2026-12-13), `docs/questy/questy.md`, `docs/progress/hamza/CURRENT.md`, `hoversite`, and `quest-pdf-service` (v1.20.9).
 
-- Public URL is now https://questbooking.ai (questheaven.com redirects there, checked 2026-11-04). The live homepage still markets "safari quote software for Uganda tour operators".
-- Direction in the plan: from "quote builder for tour operators" to "the software a travel company runs on". Next to quotes and packages, an operator gets their website (cloned into the HoverSite engine, hosted on Cloudflare, edited and SEO-managed from Quest one page at a time) and their blog (written by the MotiBlog engine).
-- Ask Quest: an in-app agent (AI SDK on Vercel Functions, about 89 typed tools, approval cards, no shell) that acts across Quest data (packages, destinations, quotes), the blog and the website. Long site work runs on a Hetzner worker with Docker-sandboxed builds; durable long jobs on Vercel Workflow.
-- HoverSite and MotiBlog started under Hamza's HoverNotes/Jenga work and are now engines behind Quest, called with a service key per company.
-- Rollout status (from the plan): blog live for the internal test company first; Sites section and Ask Quest-in-site in review/partly deployed late October 2026. Do not claim general availability.
-- Candidate public line (Needs confirmation): "Quest is becoming an agentic operating system for tour operators: one agent, Ask Quest, works across their quotes, packages, website and blog, and asks before it acts."
-- Do not name the internal test company publicly without Hamza's approval.
+### Questy (Ask Quest) — In-App Agentic Architecture
+- **220+ typed tools (`223` `defineAgentTool` definitions):** Covers quoting, itinerary planning, transport routing, catalog management, enquiries/CRM, bookings, packages, managed websites, and SEO blogs, with human-in-the-loop approval cards for external or destructive actions, persistent company memory, and saved quoting rules.
+- **Sandboxed QuickJS Code Mode (`@ai-sdk/code-mode`):** Runs multi-step read and non-approval write tool sequences inside an isolated QuickJS sandbox while keeping every `needsApproval` tool strictly direct-only.
+- **Context Engineering & Prompt Cache Optimization:** Dynamic tool-area loading (`core`, `quotes`, `catalog`, `enquiries`, `site`, `blog`) reduced cold-turn prompt size from ~51,000 tokens to 6,896 tokens and sustains 91-95%+ prompt cache hit rates across multi-turn operator conversations.
+- **Turn-Lifecycle Hooks, Compaction & R2 Spill Store:** Built `before_turn` live draft working-state digests, `before_step` checklist/timeout guards, and `after_turn` bounded continuation hooks; automatic post-turn conversation compaction with `<untrusted>` prompt-injection fencing; and an ephemeral Cloudflare R2 spill store (`agent-spill/`) so oversized tool results (>16 KB) and fetched web pages stay searchable off-context across Vercel serverless cold starts without Postgres JSONB bloat.
+- **Multimodal Document, Spreadsheet & Web Ingestion:** Built pluggable PDF OCR (`Mistral OCR 4.1` with R2 sidecar caching — benchmarked at 4.29s on a 15-page 6.3 MB UWA Conservation Tariff PDF with 341 structured table rows — plus RunPod fallback), Excel `.xlsx` workbook parsing (`exceljs`), heading-aware `web_read` search/pagination, and `site_screenshot` visual inspection of live draft websites.
+- **Multi-Turn Replay & Compaction Evaluation Harness:** Built a local replay lab (`npm run agent:replay`) and compaction/prompt-injection benchmark (`scripts/compaction-eval.ts`) replaying real production operator conversations (including a 43-turn verbatim transcript) across frontier models. Iterations driven by replay traces (harness hooks, batched planning/line-items, parallel transport costing with circuit breakers, FX alignment) cut build-turn latency by 65% (`789s -> 277s`), total replay wall time by 43.6% (`22.8m -> 12.8m`), and per-quote cost by 28.5% to 48%.
+
+### Managed Safari Websites, Edge Hosting & Automated SEO Blog
+- **Progressive Site Import & Hosting:** Operators import existing safari websites page-by-page (keeping unowned routes on their original host) or launch custom websites hosted on Quest with guided Domain Connect / DNS setup and SSRF-safe URL reachability + logo/favicon preview.
+- **Isolated Execution & Edge Delivery:** Site agent turns and static Astro builds run inside network-isolated Docker containers (`--network=none`, no secrets) orchestrated by a Hetzner worker claiming jobs from Neon Postgres (`FOR UPDATE SKIP LOCKED`), publishing snapshots to Cloudflare R2 served globally via a Cloudflare router Worker with 1-click rollback.
+- **Live Visual Editing & Native Forms:** Sandboxed live draft iframe synced to Questy with click-to-pick element inspection and visual screenshot reads; native booking/enquiry forms (`quest-managed-booking` and connected imported forms) feeding structured leads directly into Quest CRM with instant operator email alerts; branded `/blog` publishing powered by the internal blog engine (`MotiBlog`).
+- *Public naming rule (from `pricing-v2-plan.md`):* Keep internal engine names (`HoverSite`, `MotiBlog`) out of customer-facing copy; describe them by architecture/capability in public resume and site text.
+
+### East Africa Pricing Engine, Catalog & Platform Scale
+- **Built-in East Africa Catalog:** ~12,675 lodges/hotels, ~12,899 destinations, and ~391 activities with real room rates, meal plans, seasons, nationality-based park/conservation tariffs (FNR/EAC/Local), road-distance routing with park-gate coordinates, and live/custom multi-currency FX (USD, UGX, KES, RWF, TZS) with divergence alerts.
+- **Database & Product Infrastructure:** Migrated production/dev/stage PostgreSQL to Neon with branching workflows; added multi-user company team accounts & invitations, interactive shareable quote links with view tracking, 1-click tour packages, and external website embeds.
+- **Private Business Metrics (Do NOT publish without explicit approval):** Live prod audit on 2026-12-13 recorded 128 signed-up companies, 5 active Pro accounts (including early design partners and manual activations), and a Pricing v2 proposal introducing unified AI credits across Free / Pro / Website / Growth tiers. Do not name customer/test companies publicly without Hamza's approval.
 
 ## Needs Confirmation
 
 - Start month resolved from the live LinkedIn profile on 2026-10-13: December 2025.
 - Exact public role title: user stated CTO and co-founder.
 - Location phrasing confirmed by user on 2026-06-06: Quest is set up in Kampala, Uganda, and Hamza works on it remotely from Seoul.
-- Launch status, customer/user scale, and any measurable business outcomes.
-- Which features Hamza personally built versus inherited.
+- Whether to publicly mention signed-up company count (128 companies as of Dec 13, 2026) or keep resume focused on technical/product scale (catalog size, agent architecture, benchmark gains).
+- Whether primary focus wording in Professional Summary ("Currently focused full-time on HoverNotes, co-founder and CTO at Quest...") should stay as-is or give Quest equal headline weight.

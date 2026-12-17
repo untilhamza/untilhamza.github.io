@@ -8,16 +8,16 @@
   contents:
     - title: AI/LLM Systems
       items:
-        - AI-agent-assisted development, LLM APIs, Whisper, LangChain, LangGraph, RAG, vector search, prompt engineering, multimodal AI workflows, coding-model evaluation
+        - AI-agent-assisted development, Vercel AI SDK, agent architectures & context engineering, LLM/agent evaluations, LangGraph, LangChain, RAG, multimodal AI & OCR pipelines, Whisper, coding-model evaluation
     - title: Frontend & Product
       items:
         - Next.js, React, TypeScript, React Native, Tailwind CSS, Lexical, Chrome/Edge extensions, Obsidian/local-first workflows
     - title: Backend & Data
       items:
-        - Python, FastAPI, Node.js, Express, PostgreSQL, Supabase, Drizzle ORM, MongoDB, Redis
+        - Python, FastAPI, Node.js, Express, PostgreSQL (Neon, Supabase), Drizzle ORM, MongoDB, Redis
     - title: Infrastructure & Ops
       items:
-        - AWS Lambda, S3, EventBridge, Docker, Vercel, Cloudflare R2, Hetzner, CI/CD, PostHog, Sentry
+        - AWS Lambda, S3, EventBridge, Docker, Vercel, Cloudflare Workers & R2, Hetzner, CI/CD, PostHog, Sentry
     - title: Business & Document Systems
       items:
         - Stripe, Razorpay, webhooks, subscriptions, trials, pricing, PDF/automated document generation, email delivery
@@ -40,15 +40,16 @@
         - Used product analytics to diagnose AI Notes activation, paywall behavior, platform-specific drop-off, media payload size, warnings, and active-session health.
 
     - title: CTO & Co-founder
-      institution: Quest | Travel planning software for tour and travel companies | Remote, Kampala (Uganda) | questheaven.com
+      institution: Quest | Agentic operating system for tour and safari operators | Remote, Kampala (Uganda) | questbooking.ai
       year: Dec 2025 - Present
       description:
-        - Co-founded <a href="https://questheaven.com">Quest</a> as CTO and lead a 3-person engineering/product team building travel planning software for tour and travel companies in Uganda.
-        - Built operator workflows for travel requests, destination/accommodation/activity selection, tourists, itinerary planning, accurate pricing, quote generation, travel documents, quote email delivery, billing, analytics, and content libraries.
-        - Built structured destination/activity/accommodation/transport data workflows across Uganda and East Africa to support itinerary planning, pricing accuracy, documents, and marketing materials.
-        - Designed quote economics for real operator constraints, including USD/UGX exchange-rate settings, live/manual rate refresh, transport fuel conversion, room pricing, service fees, and quote-level cost summaries.
-        - Built branded A4 trip documents and quote PDFs, page previews, edit overrides, Cloudflare R2 storage, Resend quote emails, merge tags, sender flows, and PDF attachments.
-        - Designed the Free + Pro launch model with company-level Stripe subscriptions, full-access trials, billing settings, plan badges, and output-level gates for clean PDFs, email sending, and branding.
+        - Co-founded <a href="https://questbooking.ai">Quest</a> as CTO, leading a 3-person engineering/product team building an agentic operating system for tour and safari operators in East Africa across quoting, live pricing, CRM, managed websites, and SEO blogs.
+        - Architected <strong>Questy (Ask Quest)</strong>, an in-app AI agent with <strong>220+ typed tools</strong>, approval cards for external actions, persistent company memory and quoting rules, and an isolated QuickJS Code Mode sandbox for multi-step batch workflows.
+        - "Engineered production context management and multimodal document ingestion: dynamic tool-area loading (cutting cold-turn prompts from ~51K to ~6.9K tokens with 91-95%+ prompt cache hit rates), automatic post-turn compaction with prompt-injection fencing, an ephemeral Cloudflare R2 spill store, Mistral PDF OCR for supplier tariff sheets, and Excel (.xlsx) workbook parsing."
+        - Built an automated multi-turn replay and compaction evaluation harness grounded in real production operator conversations, using benchmark findings to drive harness hooks, batching, and FX alignment that cut build-turn latency by 65%, end-to-end replay time by 44%, and per-quote model cost by 29-48%.
+        - "Built Quest's managed safari website and blog platform: progressive page-by-page site import and chat-based AI editing with live click-to-pick preview and screenshot inspection, network-isolated Docker builds on Hetzner workers via a Postgres job queue, Cloudflare Workers/R2 edge hosting with 1-click rollback, and native booking forms wired into Quest CRM."
+        - Built the East Africa safari pricing engine and catalog (12,600+ lodges/hotels, 12,800+ destinations, and 390+ activities), nationality-based conservation/park tariffs, road-distance routing with park-gate coordinates, multi-currency live/custom FX (USD, UGX, KES, RWF, TZS), tour packages, and website embeds.
+        - Built the branded A4 trip and quote PDF microservice (Puppeteer/Handlebars pre-pagination on Hetzner), interactive shareable quote links, Resend quote email delivery, multi-user company accounts, and Stripe subscription billing.
 
     - title: Founder
       institution: JonjaBird | Agentic AI mailroom | Seoul, South Korea

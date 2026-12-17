@@ -1,7 +1,7 @@
 ---
 layout: page
-title: Quest Travel Planning Platform
-description: CTO and co-founder work building travel planning software for tour and travel companies in Uganda and East Africa
+title: Quest — Agentic OS for Tour Operators
+description: Co-founder and CTO building an agentic operating system for East African tour and safari operators across AI quoting, managed websites, SEO blogs, and live pricing
 img:
 importance: 2
 category: work
@@ -9,20 +9,20 @@ category: work
 
 <div>
   <h3>Overview</h3>
-  <p><a href="https://questheaven.com">Quest</a> is a Kampala, Uganda-based travel planning platform for tour and travel companies that I work on remotely from Seoul. I co-founded Quest as CTO and lead a 3-person engineering/product team building the platform: operator dashboards, admin tools, Uganda/East Africa destination data, travel requests, itinerary planning, accurate pricing, branded automated document generation, quote email delivery, reusable content libraries, billing, and release workflows.</p>
+  <p><a href="https://questbooking.ai">Quest</a> is a Kampala, Uganda-based agentic operating system for tour and safari operators in East Africa that I work on remotely from Seoul. I co-founded Quest as CTO and lead a 3-person engineering/product team building the platform across live safari pricing, an in-app AI agent (Questy / Ask Quest), managed safari website hosting and editing, automated SEO blogs, CRM/bookings, and branded trip PDFs.</p>
 
   <h3>Problem</h3>
-  <p>Tour operators often prepare trips through spreadsheets, scattered destination/accommodation data, manual document editing, and repeated back-and-forth with travelers. Quest turns that workflow into structured software: shared travel data becomes reusable, requests become itineraries, pricing becomes traceable, and final plans become branded quotes, documents, emails, and marketing materials.</p>
+  <p>Tour operators juggle fragmented spreadsheets, supplier tariff PDFs, scattered lodge rates, agencies for their websites and blogs, and manual quote documents. Quest consolidates those workflows into one workspace where structured travel data powers accurate quotes, live tour packages, an operator's website and blog, and an AI agent that can operate across all of them with human approval.</p>
 
   <h3>What I Built</h3>
   <ul>
-    <li><strong>Operator and admin workflows:</strong> travel requests, tourists, destination/accommodation/activity selection, itinerary planning, quote generation, analytics, billing, company settings, and role-aware access.</li>
-    <li><strong>Travel-domain data model:</strong> destinations across Uganda/East Africa, activities, hotels/lodges, room rates, transport, entry fees, geography, company content, vehicles, staff, reviews, and per-company settings.</li>
-    <li><strong>Quote economics:</strong> USD/UGX exchange-rate settings, live/manual rate refresh, transport fuel conversion, room pricing, service fees, and quote-level cost summaries.</li>
-    <li><strong>Document and marketing outputs:</strong> branded A4 trip documents, travel quotes, page previews, edit overrides, Cloudflare R2 storage, Resend quote emails, merge tags, sender flows, and PDF attachments.</li>
-    <li><strong>SaaS launch model:</strong> Free + Pro pricing, company-level Stripe subscriptions, full-access trials, billing settings, plan badges, and output-level gates for clean PDFs, email sending, and branding.</li>
+    <li><strong>Questy (Ask Quest) agent architecture:</strong> 220+ typed tools across quoting, catalog, enquiries, websites, and blogs, with approval cards for external/destructive actions, persistent company memory and quoting rules, and an isolated QuickJS Code Mode sandbox for multi-step batch operations.</li>
+    <li><strong>Context engineering &amp; multimodal ingestion:</strong> dynamic tool-area loading (cutting cold-turn prompts from ~51K to ~6.9K tokens with 91–95%+ prompt cache hit rates), automatic post-turn compaction with prompt-injection fencing, an ephemeral Cloudflare R2 spill store across serverless cold starts, Mistral PDF OCR for supplier tariff sheets, and Excel (<code>.xlsx</code>) workbook parsing.</li>
+    <li><strong>Evaluation &amp; replay lab:</strong> automated multi-turn production transcript replay and compaction benchmarks across frontier models, driving harness hooks, batching, and FX alignment that cut build-turn latency by 65%, end-to-end replay time by 44%, and per-quote model cost by 29–48%.</li>
+    <li><strong>Managed safari websites &amp; SEO blog:</strong> progressive page-by-page site import and chat-based AI editing with live click-to-pick preview and screenshot inspection, network-isolated Docker builds on Hetzner workers via a Postgres job queue, Cloudflare Workers/R2 edge hosting with 1-click rollback, native booking forms wired into Quest CRM, and automated SEO blog publishing.</li>
+    <li><strong>East Africa pricing engine &amp; document pipeline:</strong> 12,600+ lodges/hotels, 12,800+ destinations, and 390+ activities, nationality-based conservation/park tariffs, road-distance routing with park-gate coordinates, multi-currency live/custom FX (USD, UGX, KES, RWF, TZS), a Puppeteer/Handlebars A4 PDF microservice on Hetzner, shareable quote links, Resend email delivery, multi-user team accounts, and Stripe billing.</li>
   </ul>
 
   <h3>Stack</h3>
-  <p>Next.js 16, React 19, TypeScript, Tailwind CSS, PostgreSQL/Supabase, Drizzle ORM, NextAuth v5, Resend, Stripe, PostHog, Cloudflare R2, TypeScript/Express, Handlebars, Puppeteer, Docker, Hetzner, and Vercel.</p>
+  <p>Next.js 16, React 19, TypeScript, Tailwind CSS, Vercel AI SDK, QuickJS Code Mode, Mistral OCR, PostgreSQL (Neon), Drizzle ORM, NextAuth v5, Resend, Stripe, PostHog, Cloudflare Workers &amp; R2, Express, Handlebars, Puppeteer, Docker, Hetzner, and Vercel.</p>
 </div>

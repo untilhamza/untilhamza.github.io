@@ -15,21 +15,23 @@ roles:
     status: Verified from contract, user statement, and public xAI role posting; internal details confidential
 
   - id: quest-platform
-    public_name: Quest Travel Planning Platform
+    public_name: Quest
     organization: Quest, Kampala, Uganda
-    public_url: https://questheaven.com
+    public_url: https://questbooking.ai
     role: CTO and Co-founder
     period: Dec 2025 - Present
     location: Remote, Kampala (Uganda)
     evidence_file: roles/quest-platform.md
     source_repos:
       - private-local-workspace/quest/quest-web-app
+      - private-local-workspace/quest/hoversite
+      - private-local-workspace/quest/quest-pdf-service
     public_artifact_targets:
       - _pages/about.md
       - _data/cv.yml
       - _projects/
       - resume markdown files
-    status: Verified local repo and user-stated CTO/co-founder role, exact dates need confirmation
+    status: Verified local repos (v0.113.0) and user-stated CTO/co-founder role; updated Dec 2026
 
   - id: quest-pdf-service
     public_name: Quest PDF Service

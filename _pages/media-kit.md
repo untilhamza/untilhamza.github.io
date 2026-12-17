@@ -83,4 +83,4 @@ For KAFXA 2026 event details, nominees and award-title wording, see [Business Le
 
 **Press contact:** [support@hovernotes.io](mailto:support@hovernotes.io) (the press address published by HoverNotes)
 
-Updated 16 December 2026.
+Updated 17 December 2026.

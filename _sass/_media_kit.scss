@@ -248,6 +248,11 @@ html[data-theme='dark'] .media-kit-item .media-kit-photo-frame {
     }
   }
 
+  .media-kit-credit {
+    font-style: italic;
+    color: var(--global-text-color-light);
+  }
+
   .media-kit-file-meta {
     font-size: 0.8rem;
     color: var(--global-text-color-light);

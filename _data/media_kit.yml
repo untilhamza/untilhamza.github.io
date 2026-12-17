@@ -12,3 +12,14 @@ stories:
     image_alt: "Hamza Kyamanywa on the red carpet at the Korea-Africa Excellence Awards in Suwon, South Korea, holding his Business Leader of the Year trophy and two framed certificates."
     summary: "Ugandan engineer and startup founder Hamza Kyamanywa was named Business Leader of the Year at the third Korea-Africa Excellence Awards (KAFXA)."
     contents_label: "Award story, event fact sheet, award-name note, 9 photos and 5 short video clips"
+  - slug: jonjabird
+    title: "JonjaBird: automated mailroom for foreign inmates in Korea"
+    date: "2025–2026"
+    location: "Seoul, South Korea"
+    url: "/media-kit/jonjabird/"
+    image: "/assets/img/media-kit/jonjabird/04-jonjabird-hand-addressed-envelope.jpg"
+    image_width: 1200
+    image_height: 1600
+    image_alt: "A hand-addressed brown manila envelope marked JONJA BIRD and addressed to Seoul Eastern Detention Center beside a laptop, with personal details blurred."
+    summary: "Built out of USKA community work, JonjaBird connects foreign inmates in South Korea with their families abroad — evolving from a hand-addressed apartment desk mailroom to an end-to-end automated system."
+    contents_label: "Background story, fact sheet, privacy note, 7 documentary photos and 2 short video clips"

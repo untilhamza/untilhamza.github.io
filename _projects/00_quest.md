@@ -9,10 +9,10 @@ category: work
 
 <div>
   <h3>Overview</h3>
-  <p><a href="https://questbooking.ai">Quest</a> is a Kampala, Uganda-based agentic operating system for tour and safari operators in East Africa that I work on remotely from Seoul. I co-founded Quest as CTO and lead a 3-person engineering/product team building the platform across live safari pricing, an in-app AI agent (Questy / Ask Quest), managed safari website hosting and editing, automated SEO blogs, CRM/bookings, and branded trip PDFs.</p>
+  <p><a href="https://questbooking.ai">Quest</a> is a Kampala, Uganda-based end-to-end platform for tour and safari operators in East Africa that I build and lead remotely from Seoul as co-founder and CTO with a 3-person engineering/product team. Combining an AI website builder, managed cloud hosting, automated SEO blogging, live tour packages, CRM/enquiries, and an East Africa safari pricing engine, Quest lets non-technical tour operators import, update, and deploy their websites, attract clients organically, and turn requests into accurately priced itineraries and branded trip PDFs in one workspace.</p>
 
   <h3>Problem</h3>
-  <p>Tour operators juggle fragmented spreadsheets, supplier tariff PDFs, scattered lodge rates, agencies for their websites and blogs, and manual quote documents. Quest consolidates those workflows into one workspace where structured travel data powers accurate quotes, live tour packages, an operator's website and blog, and an AI agent that can operate across all of them with human approval.</p>
+  <p>Quest started as a safari quotation tool, where we learned that many operators weren’t converting because they lacked steady client leads: they had outdated or missing websites, weak search visibility, and had to depend on expensive outside agencies or developers for basic site updates while juggling spreadsheets and supplier tariff PDFs internally. Quest brings the entire stack together — website import, editing and edge hosting, automated SEO content, published tour packages, enquiry capture, live pricing, and an in-app AI agent (Questy / Ask Quest) that operates across all of them with human approval.</p>
 
   <h3>What I Built</h3>
   <ul>

@@ -23,3 +23,14 @@ stories:
     image_alt: "A hand-addressed brown manila envelope marked JONJA BIRD and addressed to Seoul Eastern Detention Center beside a laptop, with personal details blurred."
     summary: "Built out of USKA community work, JonjaBird connects foreign inmates in South Korea with their families abroad — evolving from a hand-addressed apartment desk mailroom to an end-to-end automated system."
     contents_label: "Background story, fact sheet, privacy note, 7 documentary photos and 2 short video clips"
+  - slug: quest
+    title: "Quest: end-to-end website, SEO and operations platform for tour operators"
+    date: "2025–2026"
+    location: "Kampala, Uganda & Seoul, South Korea"
+    url: "/media-kit/quest/"
+    image: "/assets/img/media-kit/quest/quest-story-card.jpg"
+    image_width: 1200
+    image_height: 1600
+    image_alt: "Quest logo featuring an orange stylised bird mark above green Quest lettering on a white background."
+    summary: "Born from a failed gorilla-permit search in Uganda, Quest lets tour operators import, edit and host their websites, publish automated SEO blogs and tour packages, capture enquiries and generate accurate safari quotes — without relying on expensive engineers."
+    contents_label: "Origin story, product evolution, fact sheet, 6 product screenshots and brand logo"

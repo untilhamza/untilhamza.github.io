@@ -31,7 +31,7 @@ nav: false
 
 ## Short bio
 
-Hamza Kyamanywa is a Ugandan AI engineer and technical founder based in Seoul. He founded HoverNotes, an AI tool that turns online videos into study notes, and is co-founder and CTO of Quest, which is building an agentic operating system for tour operators in East Africa that includes trip planning, pricing and quotes. He also created JonjaBird, a letter service that connects foreign inmates in Korea with their families abroad, and is president of the Ugandans in South Korea Association (USKA). In October 2026 he was named Business Leader of the Year at the Korea-Africa Excellence Awards.
+Hamza Kyamanywa is a Ugandan AI engineer and technical founder based in Seoul. He founded HoverNotes, an AI tool that turns online videos into study notes, and is co-founder and CTO of Quest, an all-in-one website, hosting, automated SEO and AI quoting platform that lets tour operators in East Africa run their businesses end-to-end without depending on engineers. He also created JonjaBird, a letter service that connects foreign inmates in Korea with their families abroad, and is president of the Ugandans in South Korea Association (USKA). In October 2026 he was named Business Leader of the Year at the Korea-Africa Excellence Awards.
 
 ## Longer bio
 
@@ -39,7 +39,7 @@ Hamza Kyamanywa is a Ugandan AI engineer and technical founder based in Seoul. H
 
 He spent three years at the Seoul education technology company Bebridge, which runs Slid, moving from full-stack engineering to leading AI development. He then turned to HoverNotes full time. The idea came from replaying recorded university lectures in Korean during the COVID-19 pandemic.
 
-As co-founder and CTO of Quest, Kyamanywa leads engineering on an agentic operating system for tour operators in East Africa. Its capabilities include planning trips, working out prices and preparing quotes.
+As co-founder and CTO of Quest, Kyamanywa leads engineering on an end-to-end agentic platform for tour and safari operators in East Africa. Operators can import, edit and host their websites directly inside Quest, publish automated SEO blogs and tour packages, receive client enquiries, and generate accurately priced itineraries and branded quotes — replacing fragmented agencies and expensive custom engineering with one approachable workspace.
 
 He became president of the Ugandans in South Korea Association in 2026, after serving as its vice-president. That community work led him to create JonjaBird, which prints and posts families’ letters to inmates in Korea and scans the handwritten replies.
 
@@ -56,7 +56,7 @@ For KAFXA 2026 event details, nominees and award-title wording, see [Business Le
 | Nationality and base | Ugandan, based in Seoul | KAFXA profile, untilhamza.com |
 | Education | Electrical engineering, Korea University, cum laude. Global Korea Scholarship, 2018 | untilhamza.com |
 | HoverNotes | Founder. Browser extension that writes notes from what is said and shown in a video. Beta launched November 2024. About 30,000 Chrome Web Store users | Yonhap; HoverNotes press page; store listing read 16 December 2026 |
-| Quest | Co-founder and CTO. Agentic operating system for tour operators in East Africa, including trip planning, pricing and quotes | untilhamza.com (“agentic”, “East Africa”); questbooking.ai (Quest’s own description) |
+| Quest | Co-founder and CTO. End-to-end platform for tour operators in East Africa: import, edit and host websites, automated SEO blogging, live tour packages, client enquiries and AI safari quoting/pricing | untilhamza.com, questbooking.ai |
 | JonjaBird | Creator. Paid letter service for foreign inmates in Korea and their families. More than 100 letters in its first year | untilhamza.com (letter count); jonjabird.com (service) |
 | USKA | President since 2026, previously vice-president | ugkorea.org |
 
@@ -66,7 +66,7 @@ For KAFXA 2026 event details, nominees and award-title wording, see [Business Le
 
 - From a scholarship and studying in Korean to building software for other online learners.
 - A one-person AI startup, built in Seoul without outside investment.
-- An agentic operating system for tour operators in East Africa, built by a team working between Kampala and Seoul.
+- How a failed gorilla-permit search in Uganda led to an all-in-one website, hosting, automated SEO and AI operations platform for East African tour operators — built between Kampala and Seoul.
 - Keeping foreign inmates in Korea in touch with their families.
 
 ## Earlier coverage
@@ -83,4 +83,4 @@ For KAFXA 2026 event details, nominees and award-title wording, see [Business Le
 
 **Press contact:** [support@hovernotes.io](mailto:support@hovernotes.io) (the press address published by HoverNotes)
 
-Updated 17 December 2026.
+Updated 18 December 2026.

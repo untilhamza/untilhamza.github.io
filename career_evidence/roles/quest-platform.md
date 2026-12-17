@@ -15,7 +15,7 @@
 
 ## One-Line Positioning
 
-Co-founded and leads technology for Quest (https://questbooking.ai), an agentic operating system for tour and safari operators in East Africa. Quest unifies an East Africa safari pricing engine, an in-app AI agent (Questy / Ask Quest), managed safari website hosting and chat-based AI site editing, automated SEO blogging, tour packages, CRM/bookings, and branded trip PDFs while Hamza leads the 3-person team remotely from Seoul.
+Co-founded and leads technology for Quest (https://questbooking.ai), an all-in-one website builder, managed cloud hosting, automated SEO blogging, live tour-package publishing, and AI quoting/CRM platform for tour and safari operators in East Africa. Started as a safari quotation platform (Nov 2025) after a 2025 visit to Uganda and Mbarara with co-founder Devin Itaagi, then pivoted into an end-to-end business platform so non-technical tour operators can import, edit, and host their websites, attract organic clients, capture enquiries, and price trips without relying on expensive outside engineers — led remotely from Seoul with a 3-person team.
 
 ## Context
 

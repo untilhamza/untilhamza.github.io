@@ -37,17 +37,17 @@
       ]
     },
     {
-      "name": "Quest | Agentic operating system for tour and safari operators | Remote, Kampala (Uganda) | questbooking.ai",
+      "name": "Quest | End-to-end website, SEO & AI operations platform for tour operators | Remote, Kampala (Uganda) | questbooking.ai",
       "position": "CTO & Co-founder",
       "summary": "Dec 2025 - Present",
       "highlights": [
-        "Co-founded Quest as CTO, leading a 3-person engineering/product team building an agentic operating system for tour and safari operators in East Africa across quoting, live pricing, CRM, managed websites, and SEO blogs.",
-        "Architected Questy (Ask Quest), an in-app AI agent with 220+ typed tools, approval cards for external actions, persistent company memory and quoting rules, and an isolated QuickJS Code Mode sandbox for multi-step batch workflows.",
-        "Engineered production context management and multimodal document ingestion: dynamic tool-area loading (cutting cold-turn prompts from ~51K to ~6.9K tokens with 91-95%+ prompt cache hit rates), automatic post-turn compaction with prompt-injection fencing, an ephemeral Cloudflare R2 spill store, Mistral PDF OCR for supplier tariff sheets, and Excel (.xlsx) workbook parsing.",
-        "Built an automated multi-turn replay and compaction evaluation harness grounded in real production operator conversations, using benchmark findings to drive harness hooks, batching, and FX alignment that cut build-turn latency by 65%, end-to-end replay time by 44%, and per-quote model cost by 29-48%.",
-        "Built Quest's managed safari website and blog platform: progressive page-by-page site import and chat-based AI editing with live click-to-pick preview and screenshot inspection, network-isolated Docker builds on Hetzner workers via a Postgres job queue, Cloudflare Workers/R2 edge hosting with 1-click rollback, and native booking forms wired into Quest CRM.",
-        "Built the East Africa safari pricing engine and catalog (12,600+ lodges/hotels, 12,800+ destinations, and 390+ activities), nationality-based conservation/park tariffs, road-distance routing with park-gate coordinates, multi-currency live/custom FX (USD, UGX, KES, RWF, TZS), tour packages, and website embeds.",
-        "Built the branded A4 trip and quote PDF microservice (Puppeteer/Handlebars pre-pagination on Hetzner), interactive shareable quote links, Resend quote email delivery, multi-user company accounts, and Stripe subscription billing."
+        "Co-founded Quest as CTO, leading a 3-person team building an all-in-one website builder, cloud hosting, automated SEO, and AI operations platform for East African tour operators.",
+        "Pivoted Quest from a safari quotation tool to an end-to-end business platform after finding operators lacked modern websites, search visibility, and leads, and relied on costly outside engineers.",
+        "Built Quest's website, hosting, and SEO platform: progressive page-by-page import, chat and click-to-pick AI editing with live preview/screenshots, network-isolated Docker builds on Hetzner via a Postgres queue, Cloudflare Workers/R2 edge hosting with 1-click rollback, automated SEO blogging, 1-click tour packages, and CRM-wired booking forms.",
+        "Architected Questy (Ask Quest), an in-app AI agent with 220+ typed tools across sites, blogs, packages, enquiries, and quoting, with approval cards, company memory/quoting rules, and an isolated QuickJS Code Mode sandbox.",
+        "Engineered context management and multimodal ingestion: dynamic tool-area loading (~51K to ~6.9K cold-turn tokens, 91-95%+ prompt cache hit rates), post-turn compaction with prompt-injection fencing, ephemeral Cloudflare R2 spill store, Mistral PDF OCR for tariff sheets, and Excel (.xlsx) parsing.",
+        "Built a multi-turn replay and compaction eval harness from real operator conversations, driving harness hooks, batching, and FX alignment that cut build-turn latency by 65%, replay time by 44%, and per-quote model cost by 29-48%.",
+        "Built the East Africa pricing engine and document pipeline: 12,600+ lodges, 12,800+ destinations, 390+ activities, nationality park tariffs, park-gate road routing, multi-currency FX (USD/UGX/KES/RWF/TZS), Hetzner Puppeteer/Handlebars A4 PDFs, shareable quote links, Resend emails, team accounts, and Stripe billing."
       ]
     },
     {
